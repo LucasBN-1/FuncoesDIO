@@ -1,0 +1,9 @@
+
+pao("pao de forma")
+
+function torrar(pao)
+{
+console.log(pao + torrar)
+
+}
+
